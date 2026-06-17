@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dockerized Service Dashboard</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to right, #141e30, #243b55);
+      color: #fff;
+    }
+
+    header {
+      text-align: center;
+      padding: 2rem;
+      background: rgba(0, 0, 0, 0.2);
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 0.5rem;
+    }
+
+    header p {
+      color: #ccc;
+      font-size: 1.2rem;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+      padding: 2rem;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .card {
+      background-color: #1f2a38;
+      padding: 1.5rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+      text-align: center;
+      transition: transform 0.2s;
+    }
+
+    .card:hover {
+      transform: scale(1.03);
+    }
+
+    .card h2 {
+      margin: 0.5rem 0;
+      font-size: 1.8rem;
+      color: #5ddcff;
+    }
+
+    .card p {
+      color: #bbb;
+      font-size: 1rem;
+      margin-bottom: 1rem;
+    }
+
+    .card a {
+      display: inline-block;
+      margin-top: 0.5rem;
+      padding: 0.6rem 1.2rem;
+      background: #5ddcff;
+      color: #000;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+      transition: background 0.2s;
+    }
+
+    .card a:hover {
+      background: #44bde2;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.9rem;
+      color: #aaa;
+      background: rgba(0, 0, 0, 0.2);
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🐳 My Dockerized Web Stack</h1>
+    <p>Explore the services I containerized and connected using Docker</p>
+  </header>
+
+  <section class="cards">
+    <div class="card">
+      <h2>🌐 Nginx</h2>
+      <p>Acts as a reverse proxy and load balancer for all internal services.</p>
+      <a href="https://localhost" target="_blank">Visit Nginx</a>
+    </div>
+
+    <div class="card">
+      <h2>📝 WordPress</h2>
+      <p>Fully deployed CMS running in a containerized PHP and MySQL stack.</p>
+      <a href="https://localhost" target="_blank">Open WordPress</a>
+    </div>
+
+    <div class="card">
+      <h2>🐬 MariaDB</h2>
+      <p>Relational database container storing dynamic data for WordPress.</p>
+      <a href="#" onclick="alert('MariaDB has no web UI. Use Adminer or CLI to interact.'); return false;">Info</a>
+    </div>
+
+    <div class="card">
+      <h2>🧰 Portainer</h2>
+      <p>Web UI for managing Docker containers, networks, and volumes easily.</p>
+      <a href="http://localhost:9000" target="_blank">Go to Portainer</a>
+    </div>
+
+    <div class="card">
+      <h2>📂 Adminer</h2>
+      <p>Lightweight web-based tool to browse and manage MariaDB databases.</p>
+      <a href="http://localhost:8080" target="_blank">Launch Adminer</a>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 Dockerized by Me — Built with ❤️ using Docker & Friends.
+  </footer>
+
+</body>
+</html>
